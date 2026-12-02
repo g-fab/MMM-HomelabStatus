@@ -1,0 +1,34 @@
+.MMM-HomelabStatus .hls {
+  font-size: 0.75em;
+  line-height: 1.3;
+  text-align: center;
+}
+
+/* Tout va bien : discret, pour ne pas charger le miroir */
+.MMM-HomelabStatus .hls-ok {
+  color: #777;
+}
+
+.MMM-HomelabStatus .hls-down {
+  color: #ff5c5c;
+}
+
+.MMM-HomelabStatus .hls-warn {
+  color: #ffa733;
+}
+
+.MMM-HomelabStatus .hls-title {
+  font-weight: bold;
+  margin-bottom: 0.2em;
+}
+
+.MMM-HomelabStatus .hls-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.MMM-HomelabStatus .hls-pending,
+.MMM-HomelabStatus .hls-maint {
+  color: #ffa733;
+}
