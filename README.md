@@ -41,7 +41,7 @@ Ajouter dans le tableau `modules` de `~/MagicMirror/config/config.js` (attention
   module: "MMM-HomelabStatus",
   position: "middle_center",
   config: {
-    kumaUrl: "http://192.168.1.107:3001",
+    kumaUrl: "http://<ip-kuma>:3001",
     slug: "dashboard"
   }
 },
