@@ -6,7 +6,7 @@
  */
 Module.register("MMM-HomelabStatus", {
   defaults: {
-    kumaUrl: "http://192.168.1.107:3001",
+    kumaUrl: "http://<ip-kuma>:3001",
     slug: "dashboard",
     updateInterval: 60 * 1000,   // ms
     okText: "Homelab OK",
