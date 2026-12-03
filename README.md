@@ -53,6 +53,13 @@ Puis :
 cd ~/MagicMirror && npm run config:check
 pm2 restart mm
 ```
+## Comportement
+
+(hmlb_status_ok.png)
+(hmlb_status_check.png)
+(hmlb_status_no_ok.png)
+
+
 
 ## Options
 
