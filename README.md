@@ -67,7 +67,7 @@ pm2 restart mm
 
 ## Dépannage
 
-- **« Supervision injoignable »** : Kuma arrêté, VM `dash` éteinte, ou mauvais `kumaUrl`/`slug`. Le message d'erreur exact est dans les logs :
+- **« Supervision injoignable »** : Kuma arrêté, VM `dashboard` (where Kuma is hosted) éteinte, ou mauvais `kumaUrl`/`slug`. Le message d'erreur exact est dans les logs :
 
   ```bash
   pm2 logs mm --lines 50 | grep -i HomelabStatus
