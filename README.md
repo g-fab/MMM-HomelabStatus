@@ -55,9 +55,9 @@ pm2 restart mm
 ```
 ## Comportement
 
-(hmlb_status_ok.png)
-(hmlb_status_check.png)
-(hmlb_status_no_ok.png)
+![No Alert](hmlb_status_ok.png)
+![Alert check](hmlb_status_check.png)
+![Service down](hmlb_status_no_ok.png)
 
 
 
