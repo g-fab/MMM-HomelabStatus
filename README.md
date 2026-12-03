@@ -58,7 +58,7 @@ pm2 restart mm
 
 | Option | Défaut | Description |
 | --- | --- | --- |
-| `kumaUrl` | `http://192.168.1.107:3001` | URL de l'instance Uptime Kuma |
+| `kumaUrl` | `http://192.168.xxx.yyy:3001` | URL de l'instance Uptime Kuma |
 | `slug` | `dashboard` | Slug de la page de statut |
 | `updateInterval` | `60000` | Fréquence de rafraîchissement (ms) |
 | `okText` | `Homelab OK` | Texte affiché quand tout va bien |
